@@ -1,3 +1,17 @@
+<style>
+  #contact.contact.section {
+    background-color: #FFEED6;
+
+  }
+
+  #contact .info-wrap,
+  #contact form.card {
+    background-color: #ffffff;
+  }
+</style>
+
+
+
 <section id="contact" class="contact section">
   <!-- Section Title -->
   <div class="container section-title" data-aos="fade-up">
